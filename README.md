@@ -4,7 +4,8 @@ Like nbviewer, but uses [Quarto](https://quarto.org/) as the renderer.
 
 ## Try It
 
-[https://nbsanity.com](https://nbsanity.com)
+⚠️ I stopped hosting this site on 12/8/2026 ⚠️
+Feel free to use this code and deploy your own 
 
 ## Setup
 
